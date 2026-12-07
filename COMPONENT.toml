@@ -4,3 +4,9 @@ tier = 4
 description = "Installation guide validator and partition recipe generator for SigmaOS"
 contracts = ['installation-guide', 'partition-recipe-validator', 'uefi-guidelines']
 upstream_inspirations = ['https://github.com/linuxmint/doc-installation-guide']
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-api-documentation"
+date = "2026-12-07"
+note = "Thin scaffold/placeholder consolidated into SigmaOS-api-documentation (working implementation); repo archived (reversible via unarchive)."
