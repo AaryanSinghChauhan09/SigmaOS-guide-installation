@@ -11,7 +11,11 @@ pub struct InstallationGuideValidator {
 }
 
 impl InstallationGuideValidator {
-    pub fn new() -> Self { Self { recipes: Vec::new() } }
+    pub fn new() -> Self {
+        Self {
+            recipes: Vec::new(),
+        }
+    }
     pub fn add_partition(&mut self, mount_point: &str, fs_type: &str, size_mb: u64) {
         self.recipes.push(PartitionRecipe {
             mount_point: mount_point.to_string(),
@@ -20,7 +24,9 @@ impl InstallationGuideValidator {
         });
     }
     pub fn has_efi_boot(&self) -> bool {
-        self.recipes.iter().any(|r| r.mount_point == "/boot/efi" && r.fs_type == "fat32" && r.size_mb >= 512)
+        self.recipes
+            .iter()
+            .any(|r| r.mount_point == "/boot/efi" && r.fs_type == "fat32" && r.size_mb >= 512)
     }
 }
 
