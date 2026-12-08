@@ -174,6 +174,7 @@ mod tests {
         assert!(v.has_root() && v.has_efi_boot());
         assert!(v.validate(110 * 1024).is_empty());
         let order = v.install_order();
-        assert_eq!(order[0].mount_point, "/boot/efi");
+        assert_eq!(order[0].mount_point, "/");
+        assert_eq!(order.last().unwrap().mount_point, "/boot/efi");
     }
 }
