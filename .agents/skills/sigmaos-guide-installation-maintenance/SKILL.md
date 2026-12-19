@@ -1,6 +1,6 @@
 ---
 name: sigmaos-guide-installation-maintenance
-description: Maintain SigmaOS-guide-installation (system): Installation guide validator and partition recipe generator for SigmaOS
+description: "Maintain SigmaOS-guide-installation (system): Installation guide validator and partition recipe generator for SigmaOS"
 ---
 
 # SigmaOS-guide-installation Maintenance & Parity Skill
