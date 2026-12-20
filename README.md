@@ -1,9 +1,17 @@
 # SigmaOS-guide-installation
 
-Installation guide
+Installation partition-planning validator: models partition recipes
+(mount point, filesystem, size), validates install layouts (EFI
+presence, root filesystem, swap policy, mount ordering, size sanity),
+and emits an install-order plan — inspired by calamares partitioning
+and Debian partman.
 
-- **Category:** Documentation
-- **Engine:** docs_site
+> **Consolidation:** this repo is consolidated into
+> [SigmaOS-api-documentation](https://github.com/AaryanSinghChauhan09/SigmaOS-api-documentation)
+> (working implementation) and archived; kept for reference.
+> See `COMPONENT.toml` `[consolidation]`.
+
+- **Category:** Documentation / installer tooling
 - **Language:** Rust
 
 ## Build & Test
@@ -11,6 +19,11 @@ Installation guide
 ```sh
 cargo build
 cargo test
+cargo clippy -- -D warnings
+cargo fmt --check
 ```
 
-Part of the SigmaOS multi-repository component ecosystem.
+## See Also
+
+- [COMPONENT.toml](COMPONENT.toml) — component contract
+- [STATUS.md](STATUS.md) — working status and agent rules
