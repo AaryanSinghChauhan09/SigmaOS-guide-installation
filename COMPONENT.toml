@@ -2,6 +2,7 @@
 name = "SigmaOS-guide-installation"
 tier = 4
 description = "Installation guide validator and partition recipe generator for SigmaOS"
+license = "GPL-3.0-or-later"
 contracts = ['installation-guide', 'partition-recipe-validator', 'uefi-guidelines']
 upstream_inspirations = ['https://github.com/linuxmint/doc-installation-guide']
 
