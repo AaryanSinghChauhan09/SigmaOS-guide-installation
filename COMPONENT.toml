@@ -5,7 +5,7 @@ description = "Installation guide validator and partition recipe generator for S
 language = "rust"
 license = "GPL-3.0-or-later"
 contracts = ['installation-guide', 'partition-recipe-validator', 'uefi-guidelines']
-upstream_inspirations = ['https://github.com/linuxmint/doc-installation-guide']
+upstream = ["https://github.com/linuxmint/doc-installation-guide"]
 
 [consolidation]
 status = "consolidated"
